@@ -16,12 +16,12 @@ import {
 } from 'lucide-react';
 
 export const STORY_IMAGES = {
-  hero: '/src/assets/images/hero_belajar_kelas_tiga_1796649304919.jpg',
-  bab1: '/src/assets/images/ilustrasi_bab_satu_bermain_1796649304790.jpg',
-  bab2: '/src/assets/images/ilustrasi_bab_dua_kawan_1796649304670.jpg',
-  bab3: '/src/assets/images/ilustrasi_bab_tiga_semangat_1796649305358.jpg',
-  bab4: '/src/assets/images/ilustrasi_bab_empat_senyum_1796649306075.jpg',
-  trophy: '/src/assets/images/ilustrasi_piala_prestasi_1796649306062.jpg',
+  hero: './src/assets/images/hero_belajar_kelas_tiga_1796649304919.jpg',
+  bab1: './src/assets/images/ilustrasi_bab_satu_bermain_1796649304790.jpg',
+  bab2: './src/assets/images/ilustrasi_bab_dua_kawan_1796649304670.jpg',
+  bab3: './src/assets/images/ilustrasi_bab_tiga_semangat_1796649305358.jpg',
+  bab4: './src/assets/images/ilustrasi_bab_empat_senyum_1796649306075.jpg',
+  trophy: './src/assets/images/ilustrasi_piala_prestasi_1796649306062.jpg',
 };
 
 export function getBabImage(babNumber: number): string {

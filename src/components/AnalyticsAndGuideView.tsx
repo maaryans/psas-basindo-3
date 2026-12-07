@@ -329,7 +329,7 @@ export const AnalyticsAndGuideView: React.FC<AnalyticsAndGuideViewProps> = ({
               <strong>Jalankan Lokal:</strong> <code>npm install</code> lalu <code>npm run dev</code> (port 3000).
             </li>
             <li>
-              <strong>Build & Deploy GitHub Pages:</strong> Atur <code>base: './'</code> di <code>vite.config.ts</code> agar aset relatif bekerja di sub-folder repository GitHub Pages, jalankan <code>npm run build</code>, lalu publikasikan isi folder <code>dist/</code> melalui GitHub Actions atau branch <code>gh-pages</code>.
+              <strong>Build & Deploy GitHub Pages:</strong> Konfigurasi <code>base: './'</code> di <code>vite.config.ts</code> dan workflow otomatis <code>.github/workflows/deploy.yml</code> sudah tersedia. Cukup push ke cabang <code>main</code>/<code>master</code> atau klik <em>Run workflow</em> pada tab <strong>Actions</strong> GitHub.
             </li>
           </ul>
         </div>
